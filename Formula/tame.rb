@@ -5,21 +5,21 @@
 class Tame < Formula
   desc "Tame chaotic folders with Git-style safety — LLM semantic planning, interactive diff staging, and transactional undo"
   homepage "https://github.com/osykdev/tame"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/osykdev/tame/releases/download/v0.2.0/tame_0.2.0_darwin_amd64.tar.gz"
-      sha256 "816414f61b3c5c45b148a82b18e6513153122dcee34f71e3942a2939e57f990a"
+      url "https://github.com/osykdev/tame/releases/download/v0.2.1/tame_0.2.1_darwin_amd64.tar.gz"
+      sha256 "9988684a6a86a1b65d094b33d06871d845a85f5f33b27e477758e6fa67817ef3"
 
       define_method(:install) do
         bin.install "tame"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/osykdev/tame/releases/download/v0.2.0/tame_0.2.0_darwin_arm64.tar.gz"
-      sha256 "537831ec082dc8d2f114445fc29fd94637b768ec9a4240884d4a12f9b83218cc"
+      url "https://github.com/osykdev/tame/releases/download/v0.2.1/tame_0.2.1_darwin_arm64.tar.gz"
+      sha256 "9d56ce67d6d4fcc61cd2a92739267af6138bbe73eb13e134f7b400bd3eabc419"
 
       define_method(:install) do
         bin.install "tame"
@@ -29,15 +29,15 @@ class Tame < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/osykdev/tame/releases/download/v0.2.0/tame_0.2.0_linux_amd64.tar.gz"
-      sha256 "c9836cd72b664390e3a2a492fdc43451fc618b4b147d4da2214bf77fc0e935f9"
+      url "https://github.com/osykdev/tame/releases/download/v0.2.1/tame_0.2.1_linux_amd64.tar.gz"
+      sha256 "f69b9f7037c62eed1fb60331522305824a49284e438111a91a4a2313bdc85c37"
       define_method(:install) do
         bin.install "tame"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/osykdev/tame/releases/download/v0.2.0/tame_0.2.0_linux_arm64.tar.gz"
-      sha256 "c5c86c3409d3345da9a949b109e945843365fe026c1ab49d139e2a73c748e21d"
+      url "https://github.com/osykdev/tame/releases/download/v0.2.1/tame_0.2.1_linux_arm64.tar.gz"
+      sha256 "88f8050dc0a9aab7031c55b9b08b394adbb7f7cb4d56512959e02b72a60c123d"
       define_method(:install) do
         bin.install "tame"
       end
